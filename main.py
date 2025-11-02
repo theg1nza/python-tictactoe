@@ -20,7 +20,7 @@ class GameBoard:
 
         return False # default fallback
 
-    # Checks if a player has won/lost/stalemate
+        # Checks if a player has won/lost/stalemate
 
 
     '''
