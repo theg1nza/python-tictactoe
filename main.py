@@ -11,7 +11,7 @@ class GameBoard:
     - True if GamePiece got successfully placed
     - False otherwise
     '''
-    def insertPiece(self, row: int, col: int, piece: GamePiece) -> bool:
+    def insertPiece(self, piece: GamePiece, row: int, col: int) -> bool:
         if self.board[row][col] != 0:
             return False
 
@@ -23,8 +23,18 @@ class GameBoard:
     # Checks if a player has won/lost/stalemate
 
 
-
+    '''
+    GamePiece initializes with a colour and a position
+    Colour: 
+    - 0: reserved
+    - 1: X
+    - 2: O
+    - 3: error
+    '''
     class GamePiece:
+        def __init__(self, colour: int, position: tuple[int, int]):
+            self.colour = colour
+            self.position = position
         pass
         # piece "colour" (X, O, X lined, O lined)
 
