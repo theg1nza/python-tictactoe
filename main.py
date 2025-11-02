@@ -16,6 +16,10 @@ class GameBoard:
             return False
 
         self.board[row][col] = piece
+
+
+        return False # default fallback
+
     # Checks if a player has won/lost/stalemate
 
 
